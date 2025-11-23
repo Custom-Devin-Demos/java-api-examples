@@ -90,8 +90,7 @@ and calling setter to populate the attribute instead.
             "TransactionReference": {
                 "CustomerContext": ""
             },
-            "RequestAction": "Locator",
-            "RequestOption": "56"
+            "RequestAction": "Locator"
         },
         "OriginAddress": {
             "AddressKeyFormat": {
@@ -155,6 +154,9 @@ and calling setter to populate the attribute instead.
         }
 }
 ```
+
+**Note:** The `reqOption` parameter (e.g., "56") is configured in `application.properties` as `api.locator.reqOption=56` and is passed as a path parameter in the API endpoint URL (`/locations/{version}/search/availabilities/{reqOption}`). It should **not** be included in the JSON request body.
+
 ### Sample Response
 ```json
 {
